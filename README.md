@@ -1,22 +1,14 @@
-<img width="100%" src="https://media.licdn.com/dms/image/D4D16AQFUKuzRm2Xqmg/profile-displaybackgroundimage-shrink_350_1400/0/1716321224130?e=1721865600&v=beta&t=0px1bn_6U7T65bq83RfqlUAGsyjUZpXLPwA18ewB11A"  alt=""/>
-
----
-
 <p align="center"><kbd>Visitas totales al perfil</kbd></p>
 <p align="center"> <img style="text-align: center;" src="https://profile-counter.glitch.me/AlejandroSanchezMonzon/count.svg"  alt="Visitors counter"/></p>
 
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=$+BACKEND;$+FRONTEND;$+TESTING;$+SOFTWARE+DEVELOPING;$+BIG+DATA;$+TEAM+WORK&color=00FF27&center=true&width=500&height=50" alt=""></a>
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=$+DATA+ENGINEERING;$+AI;$+CLOUD;$+SOFTWARE+DEVELOPING;$+BIG+DATA;$+TEAM+WORK&color=00FF27&center=true&width=500&height=50" alt=""></a>
 </p>
 
 # Alejandro Sánchez Monzón
-### Data Engineer/Scientist · Software Developer 💻
+### Data Engineer 💻
 
-Técnico con gran capacidad de trabajo en equipo y con ambición por aprender y aportar en cualquier proyecto. Siempre abierto a nuevos **retos** y **desafíos**. Capacidad para **desarrollar**, **implantar**, **documentar** y **mantener** aplicaciones informáticas multiplataformas.
-
-Experiencia previa en **diseño**, **implementación** y **testing** de APIs en **Java** y **Kotlin** en **Spring Boot** y **Ktor**. Actualmente trabajando en desarrollo front-end en **Angular** (varios proyectos de forma simultánea).
-
-Estudiante del proyecto [**BIGDATA +**](bigdata), administrado por la [**Cámara de Comercio Alemana para España**](camar), en colaboración con múltiples empresas de origen alemán dentro del sector de la informática.
+¡Hola! Soy Alejandro, un apasionado del mundo de los datos. Como Ingeniero de Datos y Desarrollador Big Data, me destaco por mi sólida capacidad para trabajar en equipo y mi constante motivación para aprender y aportar en una variedad de proyectos. Siempre estoy listo para asumir nuevos retos y desafíos.
 
 > [!IMPORTANT]
 > Cabe destacar que una persona nunca termina de conocer todas las tecnologías que maneja, es por ello que este README es una guía de conceptos y bases trabajadas a lo largo de mi recorrido académico y profesional.
@@ -26,13 +18,19 @@ Estudiante del proyecto [**BIGDATA +**](bigdata), administrado por la [**Cámara
 ## `Datos Personales`
 >🧠 Alejandro Sánchez Monzón.
 >
->📅 21 años.
+>📅 22 años.
+>
+>💼 The Cocktail.
 >
 >📌 Madrid, España.
 <br>
 
 ## `Experiencia`
-`Hogrefe TEA Ediciones | Junior Software Developer (2023-2024)`
+`The Cocktail | Data Engineer Intern (2024 - Actualmente)`
+>
+> * 
+
+`Hogrefe TEA Ediciones | Software Developer Junior (2023-2024)`
 >
 > * Desarrollo web de diversas páginas web para la empresa mediante tecnologías como **Angular**.
 >
@@ -42,7 +40,7 @@ Estudiante del proyecto [**BIGDATA +**](bigdata), administrado por la [**Cámara
 
 <br><br>
 
-## `Lenguajes en aprendizaje`
+## `Lenguajes de programación`
 <div align="center">
     <img style="height: 3rem; object-fit: cover;" title="TypeScript" src="https://www.svgrepo.com/show/439022/typescript.svg" alt="TypeScript"/>
     &nbsp;
@@ -58,6 +56,8 @@ Estudiante del proyecto [**BIGDATA +**](bigdata), administrado por la [**Cámara
     &nbsp;
     <img style="height: 3rem; object-fit: cover;" title="CSS" src="https://www.svgrepo.com/show/373535/css.svg" alt="CSS"/>
     &nbsp;
+    <img style="height: 3rem; object-fit: cover;" title="Scala" src="https://www.svgrepo.com/show/354313/scala.svg" alt="Scala"/>
+    &nbsp;
 </div>
 
 <br>
@@ -67,29 +67,19 @@ Estudiante del proyecto [**BIGDATA +**](bigdata), administrado por la [**Cámara
 <div align="center">
     <img style="height: 3rem; object-fit: cover;" title="Git" src="https://www.svgrepo.com/show/452210/git.svg" alt="Git"/>
     &nbsp;
-    <img style="height: 3rem; object-fit: cover;" title="SQLite" src="https://www.svgrepo.com/show/374094/sqlite.svg" alt="SQLite"/>
-    &nbsp;
-    <img style="height: 3rem; object-fit: cover;" title="H2" src="https://dbdb.io/media/logos/h2-logo.svg" alt="H2"/>
+    <img style="height: 3rem; object-fit: cover;" title="MySQL" src="https://www.svgrepo.com/show/373848/mysql.svg" alt="MySQL"/>
     &nbsp;
     <img style="height: 3rem; object-fit: cover;" title="MongoDB" src="https://www.svgrepo.com/show/439231/mongodb.svg" alt="MongoDB"/>
     &nbsp;
     <img style="height: 3rem; object-fit: cover;" title="Microsoft SQL Server" src="https://www.geekandjob.com/uploads/wiki/43b8c92d2a8fcd2a95ae6bf30c18494dae92467a.png" alt="Microsoft SQL Server"/>
     &nbsp;
-    <img style="height: 3rem; object-fit: cover;" title="Firebase" src="https://www.svgrepo.com/show/373595/firebase.svg" alt="Firebase"/>
-    &nbsp;
-    <img style="height: 3rem; object-fit: cover;" title="JUnit 5" src="https://camo.githubusercontent.com/abbaedce4b226ea68b0fd43521472b0b146d5ed57956116f69752f43e7ddd7d8/68747470733a2f2f6a756e69742e6f72672f6a756e6974352f6173736574732f696d672f6a756e6974352d6c6f676f2e706e67"  alt=""/>
-    &nbsp;
-    <img style="height: 3rem; object-fit: cover;" title="Mockito" src="https://www.simplilearn.com/ice9/free_resources_article_thumb/Mockito_Junit_Tutorial.png" alt=""/>
+    <img style="height: 3rem; object-fit: cover;" title="JUnit 5" src="https://junit.org/junit5/assets/img/junit5-logo.png"  alt=""/>
     &nbsp;
     <img style="height: 3rem; object-fit: cover;" title="Maven" src="https://www.svgrepo.com/show/373829/maven.svg" alt="Maven"/>
     &nbsp;
     <img style="height: 3rem; object-fit: cover;" title="Gradle" src="https://www.svgrepo.com/show/353831/gradle.svg" alt="Gradle"/>
-    <br><br>
-    <img style="height: 3rem; object-fit: cover;" title="Hibernate JPA" src="https://www.svgrepo.com/show/353874/hibernate.svg" alt="Hibernate JPA"/>
     &nbsp;
     <img style="height: 3rem; object-fit: cover;" title="Spring Boot" src="https://www.svgrepo.com/show/376350/spring.svg" alt="Spring Boot"/>
-    &nbsp;
-    <img style="height: 3rem; object-fit: cover;" title="Ktor" src="https://avatars.githubusercontent.com/u/28214161?s=280&v=4" alt=""/>
     &nbsp;
     <img style="height: 3rem; object-fit: cover;" title="Docker" src="https://www.svgrepo.com/show/452192/docker.svg" alt="Docker"/>
     &nbsp;
@@ -97,7 +87,7 @@ Estudiante del proyecto [**BIGDATA +**](bigdata), administrado por la [**Cámara
     &nbsp;
     <img style="height: 3rem; object-fit: cover;" title="Angular" src="https://www.svgrepo.com/show/452156/angular.svg" alt="Angular"/>
     &nbsp;
-<img style="height: 3rem; object-fit: cover;" title="Astro" src="https://www.svgrepo.com/show/373446/astro.svg" alt="Astro"/>
+    <img style="height: 3rem; object-fit: cover;" title="Apache Spark" src="https://cdn.icon-icons.com/icons2/2699/PNG/512/apache_spark_logo_icon_170560.png" alt="Apache Spark"/>
     &nbsp;
 </div>
 
@@ -122,26 +112,17 @@ Estudiante del proyecto [**BIGDATA +**](bigdata), administrado por la [**Cámara
 <br>
 
 ## `Contacto`
-> <img style="height: 1rem;" title="Gmail" src="https://www.svgrepo.com/show/452213/gmail.svg" alt="Gmail"/> &nbsp; alejandrosanchezmonzon1@gmail.com
->
-> <img style="height: 1rem;" title="Gmail" src="https://www.svgrepo.com/show/452213/gmail.svg" alt="Gmail"/> &nbsp; alejandro.sanchezm@cesjuanpablosegundo.es
->
-> * <a href="https://x.com/alesm_z">X</a>
+> * <a href="mailto:alejandrosanchezmonzon1@gmail.com">alejandrosanchezmonzon1@gmail.com</a> 
 >
 > * <a href="https://www.linkedin.com/in/alejandrosm/">LinkedIn</a>
->
-> * <a href="https://alejandrosanchezmonzon.github.io/">Portfolio</a>
-
 <br>
 
 ## `Títulos oficiales`
-- Graduado en ***Ciclo Formativo Grado Superior. Desarrollo de Aplicaciones Multiplataforma***, en [***IES Luis Vives***][website].
+- Graduado en ***Proyecto BIGDATA+. Análisis de Datos y Procesos***, en [***Cámara de Comercio Alemana para España***][camara].
+>
+- Graduado en ***Ciclo Formativo Grado Superior. Desarrollo de Aplicaciones Multiplataforma***, en [***IES Luis Vives***][iesluisvives].
 >
 - Título ***Cambridge First Certificate*** (Nivel B2).
->
-- Diploma Honorífico ***[Fundación REPSOL][website2]*** a la innovación y el emprendimiento.
->
-- Certificados proporcionados por ***[OpenWebinars][openwebinars]*** y ***[Open Bootcamp][openbootcamp]*** sobre diferentes tecnologías (listado en mi [***LinkedIn***][linkedin]).
 >
 - Certificado de Desarrollador **Backend** en Kotlin, expirado por [***JetBrains***][jetbrains].
 >
@@ -168,11 +149,7 @@ Estudiante del proyecto [**BIGDATA +**](bigdata), administrado por la [**Cámara
 </div>
 
 <!-- LINK -->
-[website2]: https://www.fundacionrepsol.com/es
-[correo]: alejandrosanchezmonzon1@gmail.com
-[bigdata]: https://www.ahk.es/es/servicios/formacion/proyecto-big-data-programa-dual-analisis-de-datos-y-procesos/proyecto-big-data-candidatos
+[iesluisvives]: https://www.iesluisvives.es/
 [camara]: https://www.ahk.es/es/
-[openwebinars]: https://openwebinars.net
-[openbootcamp]: https://open-bootcamp.com/
 [jetbrains]: https://www.jetbrains.com/company/partners/kotlin/
 [aws]: https://aws.amazon.com/es/certification/certified-cloud-practitioner/

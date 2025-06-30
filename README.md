@@ -124,9 +124,9 @@
 >
 - Título ***Cambridge First Certificate*** (Nivel B2).
 >
-- Certificado de Desarrollador **Backend** en Kotlin, expirado por [***JetBrains***][jetbrains].
+- Certificado de Desarrollador **Backend** en Kotlin, expedido por [***JetBrains***][jetbrains].
 >
-- AWS Cloud Practitioner, expirado por [***Amazon Web Services***][aws].
+- AWS Cloud Practitioner, expedido por [***Amazon Web Services***][aws].
 
 <br>
 

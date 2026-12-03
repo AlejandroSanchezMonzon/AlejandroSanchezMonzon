@@ -1,0 +1,78 @@
+name: Refresh contribution snake
+
+'on':
+  push:
+    branches: [main]
+    paths: ['.github/workflows/contribution-snake.yml']
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: profile-contribution-snake
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: read
+    steps:
+      - name: Generate light and dark SVGs
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg?palette=github-light
+            dist/github-snake-dark.svg?palette=github-dark
+      - name: Validate animation and respect reduced motion
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from xml.etree import ElementTree
+          for name in ('github-snake.svg', 'github-snake-dark.svg'):
+              path = Path('dist') / name
+              text = path.read_text()
+              assert ElementTree.fromstring(text).tag == '{http://www.w3.org/2000/svg}svg'
+              assert text.count('@keyframes') > 20 and 'infinite' in text, 'Calendar too sparse; keeping previous animation'
+              css = '@media (prefers-reduced-motion: reduce){*{animation:none!important}}'
+              path.write_text(text.replace('</style>', css + '</style>', 1))
+          PY
+      - name: Hand off verified SVGs
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: contribution-svg
+          path: dist/github-snake*.svg
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: generate
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Check out the profile repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+      - name: Download this run's SVGs
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: contribution-svg
+          path: generated-snake
+      - name: Update only the two profile assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          install -m 644 generated-snake/github-snake.svg assets/github-snake.svg
+          install -m 644 generated-snake/github-snake-dark.svg assets/github-snake-dark.svg
+          git add -- assets/github-snake.svg assets/github-snake-dark.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh profile contribution snake'
+          git push origin HEAD:refs/heads/main

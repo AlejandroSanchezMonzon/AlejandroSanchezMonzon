@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="270" viewBox="0 0 800 270">
+  <defs>
+    <linearGradient id="background" x2="100%" y2="100%">
+      <stop stop-color="#08172c"/>
+      <stop offset="1" stop-color="#0b2e59"/>
+    </linearGradient>
+    <linearGradient id="flow">
+      <stop stop-color="#58aaff"/>
+      <stop offset="1" stop-color="#6df7af"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#bfdcff" stroke-opacity=".12"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="798" height="268" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="800" height="270" fill="#08172c"/>
+    <rect width="800" height="270" fill="url(#background)"/>
+    <path d="M0 49h800v221H0z" fill="url(#grid)"/>
+    <path d="M1 48.5h798" stroke="#83bfff" stroke-opacity=".4"/>
+    <circle cx="27" cy="24" r="4" fill="#6df7af"/>
+    <circle cx="43" cy="24" r="4" fill="#6395c4"/>
+    <circle cx="59" cy="24" r="4" fill="#426d99"/>
+    <text x="400" y="32" fill="#b9d6f5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="21">~/azure/pipelines</text>
+
+    <g fill="none" stroke-width="2.5">
+      <path d="M173 113h454" stroke="url(#flow)"/>
+      <path d="m274 106 8 7-8 7m226-14 8 7-8 7" stroke="#a3d8ff" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M69 113h29m604 0h29" stroke="#73b8f5" stroke-dasharray="3 5"/>
+    </g>
+    <g stroke-width="2">
+      <rect x="103" y="77" width="72" height="72" rx="16" fill="#102d4e" stroke="#61b2ff"/>
+      <rect x="364" y="77" width="72" height="72" rx="16" fill="#102e50" stroke="#71c7ff"/>
+      <rect x="625" y="77" width="72" height="72" rx="16" fill="#113b4f" stroke="#6df7af"/>
+    </g>
+    <g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M119 130v-24l11 6v-12l12 8v-13h12v35zm8-8h2m8 0h2m8 0h2" stroke="#90d0ff"/>
+      <path d="M382 101c0-9 36-9 36 0s-36 9-36 0zm0 0v24c0 9 36 9 36 0v-24m-36 12c0 9 36 9 36 0" stroke="#a4dbff"/>
+      <path d="M643 128v-29m0 29h35m-27-7v-8m10 8v-16m10 16v-24" stroke="#83ffc1"/>
+    </g>
+    <g fill="#f3f8ff" font-family="system-ui, sans-serif" font-size="30" font-weight="650" text-anchor="middle">
+      <text x="139" y="194">Data Factory</text>
+      <text x="400" y="194">Data Lake</text>
+      <text x="661" y="194">Synapse</text>
+    </g>
+    <path d="m350 227 9 7-9 7" fill="none" stroke="#6df7af" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M371 234h77" stroke="#6df7af" stroke-opacity=".42" stroke-width="2"/>
+    <rect x="445" y="226" width="9" height="15" rx="1" fill="#6df7af"/>
+  </g>
+  <rect x="1" y="1" width="798" height="268" rx="22" fill="none" stroke="#5d9cdb" stroke-width="2"/>
+</svg>

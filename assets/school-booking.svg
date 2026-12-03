@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="128" viewBox="0 0 800 128">
+  <defs>
+    <linearGradient id="background">
+      <stop stop-color="#242636"/>
+      <stop offset="1" stop-color="#453628"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#ffdbaa" stroke-opacity=".15"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="798" height="126" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="800" height="128" fill="#242636"/>
+    <rect width="800" height="128" fill="url(#background)"/>
+    <rect width="800" height="128" fill="url(#grid)"/>
+    <g fill="#302b32" stroke="#bfa281" stroke-width="1.5">
+      <rect x="55" y="37" width="194" height="54" rx="11"/>
+      <rect x="303" y="37" width="194" height="54" rx="11"/>
+      <rect x="551" y="37" width="194" height="54" rx="11"/>
+    </g>
+    <g fill="none" stroke="#ffd6a2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M266 64h20m-7-7 7 7-7 7m235-7h20m-7-7 7 7-7 7"/>
+      <rect x="77" y="55" width="22" height="20" rx="2"/>
+      <path d="M82 52v6m12-6v6m-17 4h22m-16 5h2m5 0h2"/>
+      <path d="m328 54 22 10-22 10 5-10zm5 10h17"/>
+      <path d="M585 52l9 4v7c0 5-4 9-9 12-5-3-9-7-9-12v-7zm-4 11 3 3 5-6"/>
+    </g>
+    <g fill="#fff7ed" font-family="system-ui, sans-serif" font-size="28" font-weight="650">
+      <text x="111" y="74">Find a slot</text>
+      <text x="360" y="74">Request</text>
+      <text x="608" y="74">Approve</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="798" height="126" rx="14" fill="none" stroke="#bfa281" stroke-width="2"/>
+</svg>

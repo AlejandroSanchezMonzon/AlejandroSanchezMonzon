@@ -1,155 +1,74 @@
-<p align="center"><kbd>Visitas totales al perfil</kbd></p>
-<p align="center"> <img style="text-align: center;" src="https://profile-counter.glitch.me/AlejandroSanchezMonzon/count.svg"  alt="Visitors counter"/></p>
-
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=$+DATA+ENGINEERING;$+AI;$+CLOUD;$+SOFTWARE+DEVELOPING;$+BIG+DATA;$+TEAM+WORK&color=00FF27&center=true&width=500&height=50" alt=""></a>
-</p>
-
 # Alejandro Sánchez Monzón
-### Data Engineer 💻
 
-¡Hola! Soy Alejandro, un apasionado del mundo de los datos. Como Ingeniero de Datos y Desarrollador Big Data, me destaco por mi sólida capacidad para trabajar en equipo y mi constante motivación para aprender y aportar en una variedad de proyectos. Siempre estoy listo para asumir nuevos retos y desafíos.
+**Azure Data Engineer at Capgemini** · [LinkedIn](https://www.linkedin.com/in/alejandrosm/) · [Portfolio](https://alejandrosanchezmonzon.github.io/)
 
-> [!IMPORTANT]
-> Cabe destacar que una persona nunca termina de conocer todas las tecnologías que maneja, es por ello que este README es una guía de conceptos y bases trabajadas a lo largo de mi recorrido académico y profesional.
+![Azure data pipeline from Data Factory through Data Lake to Synapse, illustrated as a blue terminal with a green cursor.](assets/azure-pipeline.svg)
 
-<br>
+## What I build
 
-## `Datos Personales`
->🧠 Alejandro Sánchez Monzón.
->
->📅 22 años.
->
->💼 The Cocktail.
->
->📌 Madrid, España.
-<br>
+I build and maintain Azure data pipelines on an international team at Capgemini, where I joined in January 2026. One example is migrating pipelines to a metadata-driven framework, so shared workflows can be configured through metadata.
 
-## `Experiencia`
-`The Cocktail | Data Engineer Intern (2024 - Actualmente)`
->
-> * 
+I use AI tools in my day-to-day engineering work to speed up routine tasks. I’m also part of the team helping the client adopt these tools.
 
-`Hogrefe TEA Ediciones | Software Developer Junior (2023-2024)`
->
-> * Desarrollo web de diversas páginas web para la empresa mediante tecnologías como **Angular**.
->
-> * Diseño y manejo de bases de dato **Microsoft SQL Server**.
->
-> * Llamada a **APIs** con núcleo en .NET.
+On Azure, I work mainly with Data Factory, Data Lake Storage, and Synapse.
 
-<br><br>
+Previously, I built ETL/ELT pipelines and data models with dbt and Snowflake as a **Junior Data Engineer at VML The Cocktail**. Before that, I developed internal web applications and worked with REST APIs and SQL Server as a **Junior Software Engineer at Hogrefe TEA Ediciones**.
 
-## `Lenguajes de programación`
-<div align="center">
-    <img style="height: 3rem; object-fit: cover;" title="TypeScript" src="https://www.svgrepo.com/show/439022/typescript.svg" alt="TypeScript"/>
-    &nbsp;
-    <img style="height: 3rem; object-fit: cover;" title="Java" src="https://www.svgrepo.com/show/452234/java.svg" alt="Java"/>
-    &nbsp;
-    <img style="height: 3rem; object-fit: cover;" title="Kotlin" src="https://www.svgrepo.com/show/349431/kotlin.svg" alt="Kotlin"/>
-    &nbsp;
-    <img style="height: 3rem; object-fit: cover;" title="Python" src="https://www.svgrepo.com/show/452091/python.svg" alt="Python"/>
-    &nbsp;
-    <img style="height: 3rem; object-fit: cover;" title="SQL" src="https://www.svgrepo.com/show/374093/sql.svg" alt="SQL"/>
-    &nbsp;
-    <img style="height: 3rem; object-fit: cover;" title="HTML" src="https://www.svgrepo.com/show/452228/html-5.svg" alt="HTML"/>
-    &nbsp;
-    <img style="height: 3rem; object-fit: cover;" title="CSS" src="https://www.svgrepo.com/show/373535/css.svg" alt="CSS"/>
-    &nbsp;
-    <img style="height: 3rem; object-fit: cover;" title="Scala" src="https://www.svgrepo.com/show/354313/scala.svg" alt="Scala"/>
-    &nbsp;
-</div>
-
-<br>
-
-## `Tecnologías`
-
-<div align="center">
-    <img style="height: 3rem; object-fit: cover;" title="Git" src="https://www.svgrepo.com/show/452210/git.svg" alt="Git"/>
-    &nbsp;
-    <img style="height: 3rem; object-fit: cover;" title="MySQL" src="https://www.svgrepo.com/show/373848/mysql.svg" alt="MySQL"/>
-    &nbsp;
-    <img style="height: 3rem; object-fit: cover;" title="MongoDB" src="https://www.svgrepo.com/show/439231/mongodb.svg" alt="MongoDB"/>
-    &nbsp;
-    <img style="height: 3rem; object-fit: cover;" title="Microsoft SQL Server" src="https://www.geekandjob.com/uploads/wiki/43b8c92d2a8fcd2a95ae6bf30c18494dae92467a.png" alt="Microsoft SQL Server"/>
-    &nbsp;
-    <img style="height: 3rem; object-fit: cover;" title="JUnit 5" src="https://junit.org/junit5/assets/img/junit5-logo.png"  alt=""/>
-    &nbsp;
-    <img style="height: 3rem; object-fit: cover;" title="Maven" src="https://www.svgrepo.com/show/373829/maven.svg" alt="Maven"/>
-    &nbsp;
-    <img style="height: 3rem; object-fit: cover;" title="Gradle" src="https://www.svgrepo.com/show/353831/gradle.svg" alt="Gradle"/>
-    &nbsp;
-    <img style="height: 3rem; object-fit: cover;" title="Spring Boot" src="https://www.svgrepo.com/show/376350/spring.svg" alt="Spring Boot"/>
-    &nbsp;
-    <img style="height: 3rem; object-fit: cover;" title="Docker" src="https://www.svgrepo.com/show/452192/docker.svg" alt="Docker"/>
-    &nbsp;
-    <img style="height: 3rem; object-fit: cover;" title="npm" src="https://www.svgrepo.com/show/439240/npm.svg" alt="npm"/>
-    &nbsp;
-    <img style="height: 3rem; object-fit: cover;" title="Angular" src="https://www.svgrepo.com/show/452156/angular.svg" alt="Angular"/>
-    &nbsp;
-    <img style="height: 3rem; object-fit: cover;" title="Apache Spark" src="https://cdn.icon-icons.com/icons2/2699/PNG/512/apache_spark_logo_icon_170560.png" alt="Apache Spark"/>
-    &nbsp;
-</div>
-
-<br>
-
-## `Otros entornos`
-<div align="center">
-    <img style="height: 3rem; object-fit: cover;" title="Oracle VM VirtualBox" src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Virtualbox_logo.png" alt="Oracle VM VirtualBox"/>
-    &nbsp;
-    <img style="height: 3rem; object-fit: cover;" title="Android Studio" src="https://www.netcost-security.fr/wp-content/uploads/2022/02/Android-Studio-fournit-tout-ce-dont-vous-avez-besoin-pour.png" alt="Android Studio"/>
-    &nbsp;
-    <img style="height: 3rem; object-fit: cover;" title="PowerBI" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/New_Power_BI_Logo.svg/630px-New_Power_BI_Logo.svg.png" alt="PowerBI"/>
-    &nbsp;
-    <img style="height: 3rem; object-fit: cover;" title="Figma" src="https://www.svgrepo.com/show/452202/figma.svg" alt="Figma"/>
-    &nbsp;
-    <img style="height: 3rem; object-fit: cover;" title="Postman" src="https://www.svgrepo.com/show/354202/postman-icon.svg" alt="Postman"/>
-    &nbsp;
-    <img style="height: 3rem; object-fit: cover;" title="Amazon Web Services" src="https://www.svgrepo.com/show/448266/aws.svg" alt="Amazon Web Services"/>
-    &nbsp;
-</div>
-
-<br>
-
-## `Contacto`
-> * <a href="mailto:alejandrosanchezmonzon1@gmail.com">alejandrosanchezmonzon1@gmail.com</a> 
->
-> * <a href="https://www.linkedin.com/in/alejandrosm/">LinkedIn</a>
-<br>
-
-## `Títulos oficiales`
-- Graduado en ***Proyecto BIGDATA+. Análisis de Datos y Procesos***, en [***Cámara de Comercio Alemana para España***][camara].
->
-- Graduado en ***Ciclo Formativo Grado Superior. Desarrollo de Aplicaciones Multiplataforma***, en [***IES Luis Vives***][iesluisvives].
->
-- Título ***Cambridge First Certificate*** (Nivel B2).
->
-- Certificado de Desarrollador **Backend** en Kotlin, expedido por [***JetBrains***][jetbrains].
->
-- AWS Cloud Practitioner, expedido por [***Amazon Web Services***][aws].
-
-<br>
-
-## `GitHub Stats` ##
-
-<div align="center">
-  
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=AlejandroSanchezMonzon&show_icons=true&theme=dark)
-  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AlejandroSanchezMonzon&layout=compact&theme=dark)
-
-</div>
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/Elanza-48/Elanza-48/main/resources/img/github-contribution-grid-snake.svg" alt="snake" />
+<p>
+  <strong>Core stack</strong><br>
+  <kbd><img src="assets/stack-code.svg" width="14" height="14" alt="">&nbsp;Python · SQL</kbd>
+  <kbd><img src="assets/stack-transform.svg" width="14" height="14" alt="">&nbsp;PySpark</kbd>
+  <kbd><img src="assets/stack-cloud.svg" width="14" height="14" alt="">&nbsp;Azure</kbd>
+  <kbd><img src="assets/stack-platforms.svg" width="14" height="14" alt="">&nbsp;Microsoft Fabric</kbd>
 </p>
 
-<div>
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=bfbfbf&height=120&section=footer"/>
-</div>
+## Certifications
 
-<!-- LINK -->
-[iesluisvives]: https://www.iesluisvives.es/
-[camara]: https://www.ahk.es/es/
-[jetbrains]: https://www.jetbrains.com/company/partners/kotlin/
-[aws]: https://aws.amazon.com/es/certification/certified-cloud-practitioner/
+- <kbd>DP-700</kbd> [Microsoft Certified: Fabric Data Engineer Associate](https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineer-associate/) · Renewed
+- <kbd>GH-300</kbd> [GitHub Copilot](https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/)
+- <kbd>AWS</kbd> [AWS Certified Cloud Practitioner](https://aws.amazon.com/certification/certified-cloud-practitioner/)
+
+[Browse my technical certificates on GitHub](https://github.com/AlejandroSanchezMonzon/certificates).
+
+## Selected projects
+
+### [Banknote authentication with machine learning](https://github.com/AlejandroSanchezMonzon/Analisis-Datos-BIGDATA-2023-2024/tree/master/ProyectoFinal)
+
+**BIGDATA+ final project in Python data analysis** · Python, Jupyter, k-nearest neighbors, XGBoost
+
+Compares k-nearest neighbors and XGBoost for classifying genuine and counterfeit banknotes using features derived from scanned images.
+
+![Banknote classification workflow from image features to model comparison and classification.](assets/banknote-classification.svg)
+
+### [School space booking app](https://github.com/AlejandroSanchezMonzon/tfg-gestion-espacios)
+
+**DAM final team project** · Android
+
+An Android app for IES Luis Vives. Students and teachers can check availability and request shared spaces. Administrators manage bookings, spaces, and user roles.
+
+![School space booking workflow: check availability, request a space, and approve bookings that require authorization.](assets/school-booking.svg)
+
+### [Madrid waste and recycling ETL](https://github.com/AlejandroSanchezMonzon/AD-P01-Residuos)
+
+**Academic team project** · Kotlin, CSV, JSON, XML
+
+Processes Madrid's open data on waste collection and containers, converts CSV files to JSON and XML, and produces HTML reports by district and waste type.
+
+![ETL workflow: Madrid waste and container records are converted and summarized into district reports.](assets/madrid-etl.svg)
+
+### [BiquesDAM microservices](https://github.com/AlejandroSanchezMonzon/Microservicios-BiquesDAM-Spring-Ktor)
+
+**Academic team project** · Spring Boot, Ktor, Docker
+
+A team exercise in building REST APIs with Spring Boot and Ktor, backed by multiple database engines running in Docker.
+
+## GitHub activity
+
+<details open>
+  <summary>Public contribution calendar</summary>
+  <br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg">
+    <img src="assets/github-snake.svg" alt="Animated snake collecting days on my GitHub contribution calendar.">
+  </picture>
+</details>

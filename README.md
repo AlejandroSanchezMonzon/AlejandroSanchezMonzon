@@ -1,6 +1,6 @@
 # Alejandro Sánchez Monzón
 
-**Azure Data Engineer at Capgemini** · [LinkedIn](https://www.linkedin.com/in/alejandrosm/) · [Portfolio](https://alejandrosanchezmonzon.github.io/)
+**Azure Data Engineer at Capgemini** · [LinkedIn](https://www.linkedin.com/in/alejandrosm/) · [Portfolio](https://alejandrosanchezmonzon.github.io/) · [CV (PDF)](https://alejandrosanchezmonzon.github.io/cv-alejandro-sanchez-monzon.pdf)
 
 ![Azure data pipeline from Data Factory through Data Lake to Synapse, illustrated as a blue terminal with a green cursor.](assets/azure-pipeline.svg)
 
